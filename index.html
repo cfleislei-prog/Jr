@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Wonderful Girlfriend</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #f8bbd0, #fce4ec);
+            background-size: 400% 400%;
+            animation: gradientAnimation 10s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            color: #555;
+            position: relative;
+        }
+        @keyframes gradientAnimation {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        .frame {
+            border: 25px solid #fddde6;
+            border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpattern id='pattern-hearts' x='0' y='0' width='60' height='60' patternUnits='userSpaceOnUse'%3E%3Cpath d='M30 5 L40 15 L50 5 L55 10 L45 20 L55 30 L50 35 L40 25 L30 35 L20 25 L10 35 L5 30 L15 20 L5 10 L10 5 L20 15 Z' fill='%23f48fb1' /%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' fill='url(%23pattern-hearts)' /%3E%3C/svg%3E") 25 round;
+            padding: 30px;
+            border-radius: 40px;
+            box-shadow: 0 0 60px rgba(0, 0, 0, 0.3);
+            width: 85%;
+            max-width: 800px;
+            background-color: rgba(255, 255, 255, 0.9);
+            animation: fadeIn 1s ease forwards;
+            position: relative;
+            overflow: hidden;
+        }
+        .container {
+            position: relative;
+            z-index: 2;
+            display: flex; /* Use flexbox to center content */
+            flex-direction: column; /* Stack elements vertically */
+            align-items: center; /* Center horizontally */
+        }
+        /* Enhanced Cat Ears */
+        .container::before,
+        .container::after {
+            content: '';
+            position: absolute;
+            top: -40px; /* Adjusted position */
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 0 40px 40px 40px; /* Adjusted size */
+            border-color: transparent transparent #e0e0e0 transparent;
+            z-index: 1;
+        }
+        .container::before {
+            left: 10%; /* Adjusted position */
+            transform: rotate(-35deg);
+        }
+        .container::after {
+            right: 10%; /* Adjusted position */
+            transform: rotate(35deg);
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        h1 {
+            font-family: 'Brush Script MT', cursive;
+            color: #e91e63;
+            font-size: 3.5em;
+            margin-bottom: 30px;
+            animation: pulse 2s ease infinite; /* Heartbeat effect */
+            position: relative;
+            z-index: 2;
+        }
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1); /* Adjust scale for intensity */
+            }
+        }
+        p {
+            font-size: 1.3em;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 2;
+        }
+        /* Heart Design */
+        .heart {
+            color: #e91e63;
+            font-size: 2em;
+            position: absolute;
+            bottom: 10px;
+            right: 20px;
+            animation: beat 1.5s ease infinite;
+            transform-origin: center;
+        }
+        @keyframes beat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+        /* Cat Faces */
+        .cat-face {
+            position: absolute;
+            font-size: 2em;
+            opacity: 0.5;
+            z-index: 1;
+        }
+        .cat-face:nth-child(1) {
+            left: 10px;
+            top: 30%;
+        }
+        .cat-face:nth-child(2) {
+            right: 20px;
+            top: 40%;
+        }
+        .cat-face:nth-child(3) {
+            left: 30%;
+            bottom: 20px;
+        }
+        .cat-face:nth-child(4) {
+            right: 10%;
+            bottom: 30%;
+        }
+        /* Paw Prints */
+        .paw-prints {
+            position: absolute;
+            font-size: 1.5em;
+            opacity: 0.3;
+        }
+        .paw-prints:nth-child(1) {
+            left: 5%;
+            top: 10%;
+        }
+        .paw-prints:nth-child(2) {
+            right: 5%;
+            bottom: 10%;
+        }
+        /* Visible Whiskers */
+        .whiskers::before,
+        .whiskers::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 2px;
+            background-color: #777;
+            top: 50%;
+            z-index: 0;
+        }
+        .whiskers::before {
+            left: -60px;
+            transform: translateY(-50%) rotate(15deg);
+        }
+        .whiskers::after {
+            right: -60px;
+            transform: translateY(-50%) rotate(-15deg);
+        }
+        /* Image Styling */
+        img {
+            max-width: 150px; /* Adjust for smaller size */
+            height: auto;
+            border-radius: 15px;
+            margin-top: 20px; /* Adjust spacing */
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+            margin-bottom: 20px; /* Ensure spacing below the image */
+        }
+        img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="frame">
+        <div class="container">
+            <h1>To My Purr-fect Girlfriend</h1>
+            <div style="position: relative;" class="whiskers">
+                <span class="cat-face">🐱</span>
+                <span class="cat-face">🐱</span>
+                <span class="cat-face">🐱</span>
+                <span class="cat-face">🐱</span>
+                <p>Thinking of you always makes my day brighter. You always make me smilee.</p>
+              <h2>I LOVE YOU</h2>
+              <p>from:best coder</p>
+            </div>
+            <!-- PASTE YOUR IMAGE URL HERE: -->
+            <img src="https://cdn.discordapp.com/attachments/1436686464229576778/1441062745377083502/IMG_20251120_204339.jpg?ex=69206dc4&is=691f1c44&hm=c7eb50d82fe2cbf940b72d45e5680213da0424e32761d2c7e77a2134c35d3b71&" alt="Cute lustration">
+            <div class="heart">&hearts;</div>
+        </div>
+        <span class="paw-prints">🐾</span>
+        <span class="paw-prints">🐾</span>
+    </div>
+</body>
+</html>
